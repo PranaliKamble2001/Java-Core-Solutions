@@ -69,13 +69,14 @@ Nested loop mastery and 2D data manipulation:
 ------------------------------------------------------------------------------------------------
 
 ## Technical Competencies
-* **Collections Framework:** Expert use of `HashMap`, `LinkedHashMap`, `HashSet`, and `ArrayList`.
-* **Big O Awareness:** Algorithms optimized for **Linear Time Complexity** $O(n)$ and **Space Efficiency**.
-* **Memory Management:** Strategic use of `StringBuilder` to handle String immutability.
-* **Pattern Mastery:** Implementation of Two-Pointers, Sliding Windows, and Frequency Mapping.
+## Concepts Practised
+- Collections: `HashMap`, `LinkedHashMap`, `HashSet`, `ArrayList`
+- Patterns: two pointers, sliding window, frequency mapping
+- Time and space complexity analysis
+- `StringBuilder` for efficient string building
 
 ## How to Run
 1. **Clone** the repository.
-2. **Open** in Eclipse Enterprise Edition.
+2. **Open** in Eclipse or any Java IDE.
 3. **Navigate** to the `src` directory.
 4. **Run** `Main.java` to view the project status dashboard.
